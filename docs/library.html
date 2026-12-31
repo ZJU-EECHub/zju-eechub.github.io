@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>前往对应栏目 · EEC Hub</title>
+<script>
+const topic=new URLSearchParams(location.search).get('topic');
+const target=new Map([['项目实践','projects.html#teamwork'],['科研竞赛','projects.html#research'],['竞赛','projects.html#contest']]);
+location.replace(target.get(topic)||'courses.html#methods');
+</script></head><body>请选择栏目
+<a href="courses.html#methods">选课指南</a> · <a href="courses.html#topics">学习主题</a> · <a href="courses.html#tools">学习工具</a> · <a href="projects.html#teamwork">项目协作</a> ·
+<a href="projects.html#research">科研入门</a> · <a href="projects.html#contest">竞赛组队与展示</a></body></html>
