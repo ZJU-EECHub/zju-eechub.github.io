@@ -317,7 +317,17 @@ mark{background:var(--sky);color:var(--title);border-radius:3px}
 }
 
 /* 课程学习 */
-.courseNav{height:auto;gap:12px;margin-top:18px}
+.courseNav{height:auto;gap:10px;margin-top:18px;flex-wrap:wrap}
+.courseNav a:last-child{color:var(--t)}
+.creditIntro{display:flex;align-items:center;gap:18px;padding:24px;border-radius:var(--r);border:var(--stroke);background:linear-gradient(110deg,var(--from),var(--bg))}
+.creditIntro .primary{flex:none;margin-left:auto}
+.creditIntro p{margin-top:4px;font-size:14px}
+@media(max-width:850px){
+ .bannerText:has(.courseNav){max-width:100%}
+ .courseNav{width:fit-content;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .creditIntro{display:grid;grid-template-columns:auto 1fr;align-items:start}
+ .creditIntro .primary{grid-column:2;margin-left:0}
+}
 .courseNav a{display:flex;justify-content:center;gap:8px;padding:9px 14px;min-height:42px;height:auto;background:var(--paper);border:var(--stroke);border-radius:10px;font-size:15px;font-weight:600;color:var(--title);white-space:nowrap}
 .courseNav b,.courseNav .i{color:var(--t)}
 .courseNav b{font:600 14px "Segoe UI",sans-serif}
@@ -338,7 +348,9 @@ mark{background:var(--sky);color:var(--title);border-radius:3px}
  .courseNav .i{display:none}
 }
 @media(max-width:650px){
- .courseNav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .courseNav{width:100%;gap:7px}
+ .creditIntro{gap:12px;padding:18px}
+ .creditIntro .badge{width:36px;height:36px}
  .courseNav a{padding:8px 0;gap:4px;font-size:13px}
  .courseNav b{font-size:12px}
  .courseMethods a{font-size:14px;padding:12px;gap:8px}
